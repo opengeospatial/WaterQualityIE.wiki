@@ -1,6 +1,6 @@
 This content is mostly stolen from OGC Environmental Linked Features Interoperability Experiment (ELFIE) wiki, thanks Dave Blodgett for this clean intro to GitHub. 
 
-As described in the [contributing](https://github.com/opengeospatial/boreholeie/#contributing-to-the-github-repository) section of the readme, content can be submitted via pull request or by opening a new issue pointing to content that needs to be brought in. This page describes how to add content to a fork of the repository and submit a pull request containing those changes.
+As described in the [contributing](https://github.com/opengeospatial/WaterQualityIE/#contributing-to-the-github-repository) section of the readme, content can be submitted via pull request or by opening a new issue pointing to content that needs to be brought in. This page describes how to add content to a fork of the repository and submit a pull request containing those changes.
 
 ### git and git BASH
 
